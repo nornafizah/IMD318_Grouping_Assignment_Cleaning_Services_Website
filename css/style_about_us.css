@@ -1,0 +1,126 @@
+body
+{
+  background-color: aliceblue;
+  margin: 0;
+  font-family: Arial;
+}
+
+.header
+{
+  padding: 15px;
+  background-color:cornflowerblue;
+  color: white;
+  font-size: 25px;
+  font-family: arial;
+}
+
+
+h2
+{
+  font-family: arial;
+  color: white;
+  font-size: 20px;
+  background-color: slategrey;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+
+p 
+{
+  font-family: times new roman;
+  color: black;
+  font-size: 25 px;
+  text-align: center;
+}
+
+.navbar
+{background-color: midnightblue ;
+ padding: 20px}
+
+.navbar ul
+{list-style: none;
+ display: flex;
+ justify-content: center;
+ gap: 30px;
+ margin: 0;
+ padding: 0;}
+
+.navbar ul li a 
+ {color: whitesmoke;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 14px;}
+
+.navbar ul li a: hover
+{ text-decoration:underline; }
+
+
+.info-container 
+{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;      
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;             
+    width: 100%;             
+    padding: 40px 0;        
+    margin: 20px 0;          
+}
+
+.info-box 
+{
+    flex: 1; 
+    text-align: center;      
+    padding: 0 20px;         
+    border-right: 1px solid #e0e0e0; 
+    box-sizing: border-box;
+}
+
+.info-box:last-child 
+{
+    border-right: none;
+}
+    
+.info-box .icon 
+{
+    font-size: 40px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.info-box h3 
+{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.info-box p 
+{
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 768px) 
+{
+    .info-container 
+    {
+        flex-direction: column;
+    }
+    .info-box 
+    {
+        border-right: none;
+        border-bottom: 1px solid #e0e0e0;
+        padding: 30px 20px;
+    }
+    .info-box:last-child {
+        border-bottom: none;
+    }
